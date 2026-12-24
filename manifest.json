@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Tuzak Avcısı",
+  "version": "1.0.0",
+  "description": "Kullanım koşulları, gizlilik ve abonelik sayfalarındaki riskli maddeleri alıntısıyla gösterir. Hukuki tavsiye vermez.",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "host_permissions": ["https://generativelanguage.googleapis.com/*"],
+  "background": { "service_worker": "src/background.js" },
+  "action": { "default_title": "Bu sayfayı tara" },
+  "options_ui": { "page": "src/options.html", "open_in_tab": false },
+  "content_scripts": [{
+    "matches": ["https://*/*", "http://*/*"],
+    "include_globs": ["*terms*", "*/tos*", "*privacy*", "*user-agreement*", "*end-user*", "*subscription*agreement*", "*sozlesme*", "*kosul*", "*gizlilik*", "*kvkk*", "*Policy:*"],
+    "js": ["src/core.js", "src/page.js"],
+    "run_at": "document_idle"
+  }]
+}

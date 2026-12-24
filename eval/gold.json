@@ -1,0 +1,131 @@
+{
+ "not": "1 madde var, 0 yok, null etiketleyenin de karar veremediği durum (puanlanmaz). Tanımlar src/core.js başlıklarıdır. Etiketler Claude Code tarafından metin okunarak kondu, bir hukukçu denetlemedi. \"görülmemiş\" setin etiketleri motor o metinlerde çalıştırılmadan önce kondu.",
+ "belgeler": {
+  "github": {
+   "set": "geliştirme",
+   "url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+   "gold": {
+    "renew": null,
+    "change": 1,
+    "terminate": 1,
+    "court": 0,
+    "liability": 1,
+    "license": 1,
+    "indemnity": 1,
+    "refund": 1
+   }
+  },
+  "netflix": {
+   "set": "geliştirme",
+   "url": "https://help.netflix.com/legal/termsofuse",
+   "gold": {
+    "renew": 1,
+    "change": 1,
+    "terminate": 0,
+    "court": 1,
+    "liability": 1,
+    "license": 0,
+    "indemnity": 0,
+    "refund": 1
+   }
+  },
+  "spotify": {
+   "set": "geliştirme",
+   "url": "https://www.spotify.com/us/legal/end-user-agreement/",
+   "gold": {
+    "renew": 1,
+    "change": 1,
+    "terminate": null,
+    "court": 1,
+    "liability": 1,
+    "license": 1,
+    "indemnity": 1,
+    "refund": 1
+   }
+  },
+  "reddit": {
+   "set": "geliştirme",
+   "url": "https://www.redditinc.com/policies/user-agreement",
+   "gold": {
+    "renew": 0,
+    "change": 1,
+    "terminate": 1,
+    "court": 0,
+    "liability": 1,
+    "license": 1,
+    "indemnity": 1,
+    "refund": 0
+   }
+  },
+  "dropbox": {
+   "set": "geliştirme",
+   "url": "https://www.dropbox.com/terms",
+   "gold": {
+    "renew": 1,
+    "change": 1,
+    "terminate": null,
+    "court": 1,
+    "liability": 1,
+    "license": null,
+    "indemnity": 0,
+    "refund": 1
+   }
+  },
+  "wikimedia": {
+   "set": "geliştirme",
+   "url": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+   "gold": {
+    "renew": 0,
+    "change": 1,
+    "terminate": 1,
+    "court": null,
+    "liability": 1,
+    "license": 0,
+    "indemnity": 0,
+    "refund": 0
+   }
+  },
+  "stackoverflow": {
+   "set": "görülmemiş",
+   "url": "https://stackoverflow.com/legal/terms-of-service/public",
+   "gold": {
+    "renew": 0,
+    "change": 1,
+    "terminate": null,
+    "court": 1,
+    "liability": 1,
+    "license": 1,
+    "indemnity": 1,
+    "refund": 0
+   }
+  },
+  "strava": {
+   "set": "görülmemiş",
+   "url": "https://www.strava.com/legal/terms",
+   "gold": {
+    "renew": 1,
+    "change": 1,
+    "terminate": 1,
+    "court": 1,
+    "liability": 1,
+    "license": 1,
+    "indemnity": 1,
+    "refund": 1
+   }
+  },
+  "zoom": {
+   "set": "görülmemiş",
+   "url": "https://www.zoom.com/en/trust/terms/",
+   "gold": {
+    "renew": 1,
+    "change": 1,
+    "terminate": null,
+    "court": 1,
+    "liability": 1,
+    "license": 1,
+    "indemnity": 1,
+    "refund": 1
+   }
+  }
+ }
+}

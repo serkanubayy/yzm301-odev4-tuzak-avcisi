@@ -1,0 +1,17 @@
+{
+  "name": "yzm301-odev4-tuzak-avcisi",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "node --test \"tests/*.test.mjs\"",
+    "eval": "node eval/run.mjs",
+    "demo": "cypress run"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "cypress": "^16.7.0"
+  }
+}
