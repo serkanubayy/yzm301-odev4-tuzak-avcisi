@@ -4,7 +4,7 @@ YZM301 Ödev 4, Serkan Ubay (241478064). Son tarihten sonra tamamlandı.
 
 Kullanım koşulları, gizlilik ve abonelik sayfaları açıldığında metni okuyup risk raporu çıkaran Chrome uzantısı. Rapor skoru, riskli maddeyi **birebir alıntısıyla**, sade Türkçe açıklamasını ve yapılabilecek şeyi gösterir. **Hukuki tavsiye vermez**; bu cümle her raporun altında durur.
 
-Demo videosu: VIDEO_LINK
+Demo videosu: https://youtu.be/1-6Taa_B0Ts (31 saniye, Cypress kaydı)
 
 ## Kurulum
 
